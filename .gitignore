@@ -1,0 +1,23 @@
+# Build output
+target/
+build/
+bin/
+out/
+*.war
+*.jar
+*.class
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+nbproject/private/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
